@@ -1,0 +1,26 @@
+# Smart Parking Monitoring System (IoT)
+
+## Overview
+This project implements a smart parking monitoring system using ESP32
+and ultrasonic sensors to detect parking availability in real time.
+
+## Technologies Used
+- ESP32
+- Ultrasonic Sensor (HC-SR04)
+- Wi-Fi
+- Arduino IDE
+- REST API / Web Dashboard
+
+## Network Architecture
+- ESP32 sends data over Wi-Fi
+- Backend server processes parking status
+- Web/mobile app displays availability
+
+## Features
+- Real-time parking slot detection
+- Area-based monitoring
+- Wireless communication
+
+## Testing
+- Tested on actual outdoor parking area
+- Simulated using prototype model
